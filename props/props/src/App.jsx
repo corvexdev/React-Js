@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+// import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
 import './App.css'
 import Cards from "./components/card.jsx"
 import Counter from "./components/state.jsx"
@@ -14,9 +14,49 @@ import ClickEvent from './components/Events.jsx'
 import OnChangeEvent from './components/OnChangeEvent.jsx'
 import TwoStateComponent from './components/TwoStateComponent.jsx'
 import DarkMode from './components/DarkMode.jsx'
+import RenderListObjects from './components/RenderListObjects.jsx';
+import Courses from './components/Courses.jsx'
+import Movies from './components/Movies.jsx'
 
 
 function App() {
+
+  const movies = [
+    {
+      id: 1,
+      movieName: "test",
+      isAvbiable: false,
+      paragraph: "test",
+      rateMovie: 10
+    }
+  ]
+
+  const courses = [
+    {
+      id: 1,
+      title: "react",
+      instructor: "leon",
+      price: 2200
+    },
+        {
+      id: 2,
+      title: "react",
+      instructor: "leon",
+      price: 2300
+    },
+        {
+      id: 3,
+      title: "react",
+      instructor: "leon",
+      price: 2400
+    },
+        {
+      id: 4,
+      title: "react",
+      instructor: "leon",
+      price: 2500
+    }
+    ]
 
   return (
     <div className='cards'
@@ -39,7 +79,27 @@ function App() {
         <ClickEvent />
         <OnChangeEvent />
         <TwoStateComponent />
-        <DarkMode/>
+        <DarkMode />
+        <RenderListObjects />
+        {
+          courses.map(course => (
+            <Courses title={course.title}
+              instructor={course.instructor}
+              price={course.price}
+            />
+          ))
+        }
+        {
+          movies.map(movie => (
+            <Movies movieName={movie.movieName}
+              paragraph={movie.paragraph}
+              rateMovie={movie.rateMovie}
+              isAvbiable={movie.isAvbiable}
+            />
+          ))
+        }
+
+        
       </div>
     </div>
   );
