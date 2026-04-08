@@ -1,0 +1,72 @@
+/* Center the counter on the page */
+.counter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    gap: 25px;
+    padding: 40px;
+    margin-top: 70px;
+    border-radius: 20px;
+    background: white;
+box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+
+    /* Center it in the page */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Circle for count */
+.count-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: 700;
+    color: #4f46e5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* Buttons styling */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    font-family: "Montserrat", "Poppins", sans-serif;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    opacity: 0.95;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Button colors */
+.increase {
+    background: #22c55e;
+}
+
+.decrease {
+    background: #ef4444;
+}
+
+.reset {
+    background: #9ca3af;
+}

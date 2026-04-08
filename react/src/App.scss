@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+  
+    .header{
+        background-color:#601EF9;
+        display: flex;
+        padding: 50px;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-family: "Poppins", "Inter", "Helvetica Neue", Arial, sans-serif;
+       
+        color: white;
+        h1{
+            font-weight: 900;
+            font-size: 55px;
+            padding-bottom: 20px;
+        }
+        p{
+            font: 25px;
+        }
+    }

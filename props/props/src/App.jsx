@@ -17,6 +17,8 @@ import DarkMode from './components/DarkMode.jsx'
 import RenderListObjects from './components/RenderListObjects.jsx';
 import Courses from './components/Courses.jsx'
 import Movies from './components/Movies.jsx'
+import FormSubmit from './components/FormSubmit.jsx';
+
 
 
 function App() {
@@ -81,6 +83,7 @@ function App() {
         <TwoStateComponent />
         <DarkMode />
         <RenderListObjects />
+        <FormSubmit />
         {
           courses.map(course => (
             <Courses title={course.title}
